@@ -1,0 +1,10 @@
+{
+  "required_skills": ["Python", "SQL"],
+  "optional_skills": ["Pandas", "NumPy", "Docker", "Kubernetes"],
+  "min_optional_skills": 1,
+  "degree_minimum": "本科",
+  "min_years_experience": 2,
+  "include_keywords": ["数据分析", "后端"],
+  "exclude_keywords": ["实习", "在校生"],
+  "locations": ["上海", "北京"]
+}
